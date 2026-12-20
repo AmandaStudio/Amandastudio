@@ -2,7 +2,14 @@
 Disinilah tempat saya membuat code & menata setiap tampilan web & Aplikasi sehingga menjadi web & Aplikasi yang bisa digunakan oleh banyak orang. 
 Kami menyediakan jasa pembuatan **Website Profesional** dan **Aplikasi Kasir / Sistem Custom (Web & Android)** yang cepat, responsif, dan siap pakai untuk membantu operasional bisnis Anda.
 
----
+---<div align="center">
+  <h2>
+    <font color="#DC2626">
+      <strong>🔒 DEMI KEAMANAN KODE YANG SAYA KEMBANGKAN, SEMUA KODE SUMBER APLIKASI DAN WEB SAYA PRIVATE.</strong>
+    </font>
+  </h2>
+</div>
+
 
 ### 🚀 Demo Aplikasi Siap Pakai (Live Preview)
 Silakan uji coba langsung beberapa contoh aplikasi kami melalui tautan berikut:
