@@ -1,16 +1,25 @@
-## Hi there 👋
+### Halo, Selamat Datang di Amanda Studio 👋
 
-<!--
-**AmandaStudio/Amandastudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kami menyediakan jasa pembuatan **Website Profesional** dan **Aplikasi Kasir / Sistem Custom (Web & Android)** yang cepat, responsif, dan siap pakai untuk membantu operasional bisnis Anda.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Demo Aplikasi Siap Pakai (Live Preview)
+Silakan uji coba langsung beberapa contoh aplikasi kami melalui tautan berikut:
+
+* 🛒 **[Aplikasi Kasir Toko Sembako & Stok](https://amandastudio.web.id)** — *Dilengkapi scan barcode, manajemen kasbon, laporan omzet, cetak thermal 58mm, & kirim struk WhatsApp.*
+* 🧺 **[Aplikasi Kasir Laundry & Nota Digital](https://amandastudio.web.id)** — *Dilengkapi hitung berat gram/kg, pantau antrean cucian, cetak nota thermal 58mm, & info siap ambil via WhatsApp.*
+
+---
+
+### 🛠️ Layanan Kami
+* ✅ Pembuatan Aplikasi Kasir (POS) Web & Android Custom
+* ✅ Pembuatan Website Company Profile, Toko Online, & Landing Page SEO
+* ✅ Integrasi Printer Thermal Bluetooth & WhatsApp Otomatis
+
+---
+
+### 📞 Konsultasi & Pemesanan
+Tertarik membuat website atau aplikasi dengan nama & logo usaha Anda sendiri?
+* 💬 **WhatsApp:** [0896-0268-2476](https://wa.me)
+* 🌐 **Website:** [amandastudio.web.id](https://amandastudio.web.id)
