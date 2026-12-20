@@ -1,5 +1,5 @@
 ### Halo, Selamat Datang di Amanda Studio 👋
-
+Disinilah tempat saya membuat code & menata setiap tampilan web & Aplikasi sehingga menjadi web & Aplikasi yang bisa digunakan oleh banyak orang. 
 Kami menyediakan jasa pembuatan **Website Profesional** dan **Aplikasi Kasir / Sistem Custom (Web & Android)** yang cepat, responsif, dan siap pakai untuk membantu operasional bisnis Anda.
 
 ---
