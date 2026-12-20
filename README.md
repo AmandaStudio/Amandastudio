@@ -7,8 +7,8 @@ Kami menyediakan jasa pembuatan **Website Profesional** dan **Aplikasi Kasir / S
 ### 🚀 Demo Aplikasi Siap Pakai (Live Preview)
 Silakan uji coba langsung beberapa contoh aplikasi kami melalui tautan berikut:
 
-* 🛒 **[Aplikasi Kasir Toko Sembako & Stok](https://amandastudio.web.id)** — *Dilengkapi scan barcode, manajemen kasbon, laporan omzet, cetak thermal 58mm, & kirim struk WhatsApp.*
-* 🧺 **[Aplikasi Kasir Laundry & Nota Digital](https://amandastudio.web.id)** — *Dilengkapi hitung berat gram/kg, pantau antrean cucian, cetak nota thermal 58mm, & info siap ambil via WhatsApp.*
+* 🛒 **[Aplikasi Kasir Toko Sembako & Stok](https://sembako.amandastudio.web.id)** — *Dilengkapi scan barcode, manajemen kasbon, laporan omzet, cetak thermal 58mm, & kirim struk WhatsApp.*
+* 🧺 **[Aplikasi Kasir Laundry & Nota Digital](https://laundry.amandastudio.web.id)** — *Dilengkapi hitung berat gram/kg, pantau antrean cucian, cetak nota thermal 58mm, & info siap ambil via WhatsApp.*
 
 ---
 
